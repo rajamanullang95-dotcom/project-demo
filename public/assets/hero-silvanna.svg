@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#0d4f7a"/><stop offset="1" stop-color="#02101a"/></radialGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#8fd3ff"/><stop offset="1" stop-color="#1f6fa8"/></linearGradient>
+  </defs>
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <circle cx="200" cy="210" r="150" fill="none" stroke="#8fd3ff" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="200" cy="210" r="110" fill="none" stroke="#8fd3ff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="6 10"/>
+  <path d="M200 20l14 40-14 330-14-330z" fill="url(#ice)" transform="rotate(32 200 210)"/>
+  <path d="M110 190l90-100 90 100-90 200z" fill="none" stroke="url(#ice)" stroke-width="4"/>
+  <path d="M60 330c60-70 120-60 140 10 20-70 80-80 140-10-40 10-80 40-140 100-60-60-100-90-140-100z" fill="#06202f" stroke="url(#ice)" stroke-width="4"/>
+  <text x="200" y="490" text-anchor="middle" font-family="Georgia,serif" font-size="34" letter-spacing="6" fill="#8fd3ff">SILVANNA</text>
+</svg>
