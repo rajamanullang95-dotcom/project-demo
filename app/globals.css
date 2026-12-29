@@ -100,7 +100,7 @@ img { max-width: 100%; display: block; }
 .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
 .hero-art { position: relative; height: 560px; }
 .card-hero {
-  position: absolute; width: 58%; border-radius: 22px; border: 2px solid var(--gold);
+  position: absolute; width: 50%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 22px; border: 2px solid var(--gold);
   box-shadow: 0 30px 80px rgba(0,0,0,.7), 0 0 60px rgba(245,196,81,.25);
 }
 .c1 { left: 0; top: 40px; transform: rotate(-7deg); animation: float 6s ease-in-out infinite; }

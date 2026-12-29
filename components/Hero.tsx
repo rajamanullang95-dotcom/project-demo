@@ -37,9 +37,9 @@ export default function Hero() {
 
         <div className="hero-art">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="card-hero c1" src="/assets/hero-minsitthar.svg" alt="Minsitthar" />
+          <img className="card-hero c1" src="/assets/hero-minsitthar.jpg" alt="Minsitthar" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="card-hero c2" src="/assets/hero-silvanna.svg" alt="Silvanna" />
+          <img className="card-hero c2" src="/assets/hero-silvanna.jpg" alt="Silvanna" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img className="crest-float" src="/assets/crest.svg" alt="" />
         </div>

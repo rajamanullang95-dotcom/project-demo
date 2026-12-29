@@ -2,8 +2,8 @@ import Reveal from "./Reveal";
 import { PROGRAMS } from "@/lib/site";
 
 const IMG: Record<string, string> = {
-  minsitthar: "/assets/hero-minsitthar.svg",
-  silvanna: "/assets/hero-silvanna.svg",
+  minsitthar: "/assets/hero-minsitthar.jpg",
+  silvanna: "/assets/hero-silvanna.jpg",
   duo: "/assets/hero-duo.svg",
 };
 
